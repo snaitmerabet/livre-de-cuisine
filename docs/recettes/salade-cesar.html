@@ -1,0 +1,131 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Salade César · Brouillons de cuisine</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&family=Cormorant+Garamond:wght@400;700&family=Instrument+Serif&display=swap" rel="stylesheet"><style>
+:root{--paper:#faf9f5;--ink:#171713;--rule:#555;--ground:#e8e6e1;--muted:#8d8b85;--col:1012px;--ease:cubic-bezier(.22,1,.36,1)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--paper);color:var(--ink);font:400 14px/20px 'Arimo',sans-serif;-webkit-font-smoothing:antialiased;scroll-behavior:smooth}
+a{color:inherit;text-decoration:none} img{display:block;max-width:100%}
+.c{width:100%;max-width:var(--col);margin:0 auto;padding:0 16px}
+@media(min-width:1060px){.c{padding:0}}
+.serif{font-family:'Instrument Serif',serif;font-weight:400}
+.cap{font-size:12px;line-height:1.2;text-transform:uppercase}
+.coeur{width:.78em;height:.78em;fill:currentColor;vertical-align:-.02em;margin-left:.04em}
+/* en-tête */
+.mast{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;padding-top:34px;padding-bottom:44px}
+.titre-site{display:flex;flex-direction:column;gap:8px}
+.sous{color:var(--ink)}
+.mark{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(32px,4.2vw,48px);line-height:.95;letter-spacing:0;white-space:nowrap}
+footer .mark{font-size:clamp(34px,5.4vw,60px)}
+.mark.petit{font-size:clamp(28px,3.2vw,36px)}
+.nav{display:flex;gap:25px;margin-top:12px;white-space:nowrap}
+.nav a,.lien{position:relative;padding:8px 0}
+.nav a::after,.lien::after{content:"";position:absolute;left:0;bottom:4px;width:100%;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:right;transition:transform .18s var(--ease)}
+.nav a:hover::after,.lien:hover::after{transform:scaleX(1);transform-origin:left}
+/* photos */
+.cadre{position:relative;overflow:hidden;border:1px solid var(--rule);border-radius:3px;background:var(--ground)}
+.cadre img{width:100%;height:100%;object-fit:cover;transition:transform .25s var(--ease)}
+/* une */
+.une .cadre{height:clamp(150px,24vw,250px)}
+.une .cadre img{object-position:50% 52%}
+.legende{display:flex;gap:24px;justify-content:space-between;padding-top:16px;min-height:80px}
+.legende .t{width:256px;flex-shrink:0;font-size:20px;line-height:1.2}
+.legende .m{font-size:12px;margin-top:5px}
+.legende .d{flex:1}
+/* grilles */
+.label{margin-top:44px;font-family:'Cormorant Garamond',serif;font-weight:400;font-size:24px;line-height:1.1}
+.grille{display:grid;gap:50px;margin-top:20px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.grille.deux{grid-template-columns:338px 338px}
+.carte .cadre{height:380px}
+.carte:hover .cadre img{transform:scale(1.03)}
+.carte h3{font-family:'Instrument Serif',serif;font-weight:400;font-size:20px;line-height:1.2;letter-spacing:-.035em;margin-top:10px;transition:letter-spacing .25s var(--ease)}
+.carte:hover h3{letter-spacing:-.015em}
+/* à propos */
+.apropos{margin-top:56px}
+.apropos p{font-size:14px;line-height:20px;max-width:520px}
+/* menu des rubriques : une ligne */
+.rubs{margin-top:44px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 22px;padding:12px 0}
+.rubs a{position:relative;padding:4px 0;white-space:nowrap;font-weight:700}
+.rubs a sup{font-size:9px;margin-left:3px;vertical-align:4px}
+.rubs a::after{content:"";position:absolute;left:0;bottom:1px;width:100%;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:right;transition:transform .18s var(--ease)}
+.rubs a:hover::after{transform:scaleX(1);transform-origin:left}
+/* recherche (à la place de la lettre d'information) */
+.cherche{margin-top:35px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:20px 0;display:flex;justify-content:space-between;align-items:center;gap:24px}
+.cherche input{width:320px;max-width:60%;font:12px/1.2 'Arimo',sans-serif;background:transparent;color:var(--ink);border:0;border-bottom:1px solid transparent;padding:8px 3px;outline:none}
+.cherche input:focus{border-bottom-color:var(--rule)}
+.cherche input::placeholder{color:var(--muted)}
+.vide{margin-top:24px;display:none}
+/* pied */
+footer{margin-top:90px;padding-bottom:22px}
+footer .rang{display:flex;justify-content:space-between;gap:30px;margin-top:20px;font-size:12px}
+footer .avert{margin-top:20px;font-size:11px;max-width:640px}
+/* page de recette */
+.fil{display:flex;justify-content:space-between;margin-top:8px}
+.rtitre{font-family:'Instrument Serif',serif;font-size:clamp(40px,6.4vw,68px);line-height:.98;letter-spacing:-.04em;margin:22px 0 26px;max-width:900px}
+.bande{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.bande div{padding:14px 12px;border-left:1px solid var(--rule);min-height:64px}
+.bande div:first-child{border-left:0;padding-left:0}
+.bande b{display:block;font-weight:400;font-size:12px;text-transform:uppercase;margin-bottom:6px}
+.bande span{font-family:'Instrument Serif',serif;font-size:20px;line-height:1.1}
+.rphoto{margin-top:34px}
+.rphoto .cadre{aspect-ratio:4/5;max-height:860px;margin:0 auto;max-width:688px}
+.corps{display:grid;grid-template-columns:256px 1fr;gap:64px;margin-top:44px}
+.corps ul{list-style:none}
+.corps li{padding:7px 0;border-bottom:1px solid #d8d6d0}
+.corps h3{font-weight:400;font-size:12px;text-transform:uppercase;margin:22px 0 4px}
+.corps h3:first-of-type{margin-top:12px}
+.etape{display:grid;grid-template-columns:48px 1fr;padding:14px 0;border-bottom:1px solid #d8d6d0}
+.etape:first-of-type{padding-top:4px}
+.etape i{font-style:normal;font-family:'Instrument Serif',serif;font-size:28px;line-height:1}
+.note{margin-top:26px;font-family:'Instrument Serif',serif;font-size:22px;line-height:1.15;letter-spacing:-.02em}
+.note b{display:block;font:400 12px/1.2 'Arimo',sans-serif;text-transform:uppercase;letter-spacing:0;margin-bottom:8px}
+.src{margin-top:36px;font-size:12px;color:var(--muted)}
+.suite{display:grid;grid-template-columns:1fr 1fr;margin-top:50px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.suite a{padding:20px 12px;min-height:110px;display:flex;flex-direction:column;justify-content:space-between}
+.suite a+a{border-left:1px solid var(--rule);text-align:right}
+.suite a:first-child{padding-left:0}
+.suite span.n{font-family:'Instrument Serif',serif;font-size:23px;line-height:1.1;letter-spacing:-.035em}
+/* mouvement discret */
+@media(prefers-reduced-motion:no-preference){
+ .js .mast .mark{opacity:0;transform:translateY(16px);transition:transform .9s var(--ease),opacity .5s}
+ .js.ok .mast .mark{opacity:1;transform:none}
+ .js .une .cadre,.js .rphoto .cadre{clip-path:inset(0 0 100% 0);transition:clip-path .9s var(--ease) .25s}
+ .js.ok .une .cadre,.js.ok .rphoto .cadre{clip-path:inset(0)}
+ .js .rev .cadre{clip-path:inset(100% 0 0 0);transition:clip-path .7s var(--ease)}
+ .js .rev.vu .cadre{clip-path:inset(0)}
+}
+/* petits écrans */
+@media(max-width:760px){
+ .mast{flex-direction:column;gap:14px;padding-bottom:28px}.nav{gap:18px;margin-top:0}
+ .legende{flex-direction:column;gap:6px}.legende .t{width:auto}
+ .grille,.grille.deux{grid-template-columns:1fr 1fr;gap:24px 16px}
+ .carte .cadre{height:auto;aspect-ratio:4/5}.carte h3{font-size:17px}
+ .bande{grid-template-columns:1fr 1fr}
+ .rubs{justify-content:flex-start;gap:4px 18px}
+ .bande div:nth-child(3){border-left:0;padding-left:0}.bande div:nth-child(-n+2){border-bottom:1px solid var(--rule)}
+ .corps{grid-template-columns:1fr;gap:28px}
+ .cherche{flex-direction:column;align-items:flex-start}.cherche input{width:100%;max-width:none}
+ footer .rang{flex-direction:column;gap:8px}
+}
+
+.rphoto .cadre{border:0;border-radius:0}
+.rtitre,.suite span.n,.bande span,.etape i,.note{font-family:'Cormorant Garamond',serif;font-weight:400;letter-spacing:0}
+.rtitre{font-size:clamp(40px,5.6vw,62px);line-height:1.05;margin:24px 0 30px;font-weight:700}
+.bande span{font-size:22px;line-height:1.1}
+.etape i{font-size:30px}
+.suite span.n{font-size:24px;line-height:1.15}
+.note{font-size:22px;line-height:1.25}
+.corps h2{margin-bottom:18px}
+.corps h3:first-of-type{margin-top:0}
+footer.c{margin-top:100px}
+.revue{margin:40px 0 0;padding:16px 18px;background:#efe9dc;border-left:3px solid #b08a4a;font-size:13px;line-height:1.5;max-width:640px}
+.revue b{font:700 12px/1 'Arimo';text-transform:uppercase;letter-spacing:.03em}.revue ul{margin:8px 0 0 18px}.revue a{text-decoration:underline}
+.pastille{display:inline-block;margin-left:6px;padding:1px 6px;font-size:10px;text-transform:uppercase;border:1px solid currentColor;border-radius:9px}
+.p-haute{color:#4a7a4a}.p-moyenne{color:#a07a2a}.p-basse{color:#a04a3a}</style></head><body><header class="c mast"><div class="titre-site"><a class="mark petit" href="../index.html">Brouillons de cuisine</a><span class="sous cap">Recettes mises de côté</span></div><nav class="nav cap"><a href="../index.html#recettes">Recettes</a><a href="../index.html#rubriques">Rubriques</a><a href="../index.html#apropos">À propos</a><a href="../index.html#chercher">Chercher</a></nav></header><main class="c"><div class="fil cap"><a class="lien" href="../index.html#entrees-et-salades">Entrées et salades</a><span>20 / 223</span></div><h1 class="rtitre">Salade César</h1><div class="bande"><div><b>Pour</b><span>4 personnes</span></div><div><b>Préparation</b><span>10 min</span></div><div><b>Cuisson</b><span>12 min</span></div><div><b>Repos</b><span>20 min</span></div></div><div class="rphoto"><div class="cadre"><img src="../img/salade-cesar.jpg" alt="Salade César"></div></div><div class="corps"><div><h2 class="cap">Ingrédients</h2><ul><li>2 blancs de poulet</li><li>1 petite salade romaine</li><li>1 petit bol de croûtons</li><li>4 c. à soupe de copeaux de parmesan</li><li>1 c. à café d'huile d'olive</li><li>Sauce : 1 jaune d'œuf, 5 cl d'huile d'olive, 10 cl de crème liquide, 30 g de parmesan, 1 c. à soupe de vinaigre de cidre</li></ul></div><div><h2 class="cap">Préparation</h2><div class="etape"><i>1</i><p>Cuire les blancs de poulet 12 min à l'huile, à découvert, en les retournant. Saler, poivrer, les emballer dans de l'aluminium et les laisser refroidir.</p></div><div class="etape"><i>2</i><p>Mixer tous les ingrédients de la sauce.</p></div><div class="etape"><i>3</i><p>Trancher le poulet finement, couper la salade en bandes de 2 à 3 cm.</p></div><div class="etape"><i>4</i><p>Répartir salade, poulet, croûtons et copeaux de parmesan dans les assiettes et arroser de sauce.</p></div><p class="note"><b>À retenir</b>Quelques câpres hachées se marient bien avec cette salade.</p><p class="src">Recette d'après : Recettes à la carte</p></div></div><aside class="revue"><b>Relecture · fiabilité haute</b><p>haute</p><p>Fichier d'origine : SALADE/Salade César.pdf</p></aside><nav class="suite"><a href="salade-de-chou-fleur-tiede-oeufs-durs-et-vinaigrette-a-la-me.html"><span class="cap">← Précédente</span><span class="n">Salade de chou-fleur tiède, œufs durs et vinaigrette à la Mère Mitraille</span></a><a href="salade-de-chou-blanc-comme-au-resto-japonais.html"><span class="cap">Suivante →</span><span class="n">Salade de chou blanc comme au resto japonais</span></a></nav></main><footer class="c"><a class="mark" href="../index.html">Brouillons de cuisine</a><div class="rang"><span>223 recettes</span><span><a class="lien" href="../index.html#apropos">À propos</a></span><span>Projet personnel</span></div><p class="avert">Projet personnel, sans but commercial. Recettes rassemblées de sources diverses, avec leur origine indiquée sur chaque page. Les photos sont générées par IA et ne montrent pas les plats d'origine.</p></footer><script>
+document.documentElement.classList.add('js');
+setTimeout(()=>document.documentElement.classList.add('ok'),50);
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('vu');io.unobserve(x.target)}}),{rootMargin:'0px 0px -10% 0px'}):null;
+document.querySelectorAll('.rev').forEach(c=>io?io.observe(c):c.classList.add('vu'));
+const q=document.getElementById('q');
+if(q)q.addEventListener('input',()=>{const v=q.value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');let n=0;
+ document.querySelectorAll('.carte[data-t]').forEach(c=>{const ok=!v||c.dataset.t.includes(v);c.style.display=ok?'':'none';if(ok){n++;c.classList.add('vu')}});
+ document.querySelectorAll('.rubrique').forEach(s=>{s.style.display=[...s.querySelectorAll('.carte')].some(c=>c.style.display!=='none')?'':'none'});
+ document.getElementById('vide').style.display=n?'none':'block'});
+</script></body></html>
