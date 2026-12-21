@@ -115,6 +115,26 @@ footer .avert{margin-top:20px;font-size:11px;max-width:640px}
 .corps h2{margin-bottom:18px}
 .corps h3:first-of-type{margin-top:0}
 footer.c{margin-top:100px}
+
+@media(max-width:700px){
+ html{-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:rgba(201,134,147,.25)}
+ .nav{gap:0 6px;flex-wrap:wrap}.nav a,.fil a{display:inline-flex;align-items:center;min-height:44px;font-size:13px}
+ .nav a{padding-right:8px}.cap{font-size:13px}
+ .corps li{font-size:17px;line-height:1.5;padding:7px 0;cursor:pointer}
+ .corps li.fait{text-decoration:line-through;opacity:.4}
+ .etape p{font-size:17px;line-height:1.6}.note{font-size:16px;line-height:1.55}
+ .src{font-size:13px;line-height:1.6}.src a{display:inline-block;padding:10px 0}
+ .revue{font-size:14px}.suite a{padding:22px 0;min-height:44px}
+ #q,.cherche input{font-size:16px;min-height:48px}
+ #rubriques,#themes{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -15px;padding:0 15px;gap:0 22px;white-space:nowrap}
+ #rubriques::-webkit-scrollbar,#themes::-webkit-scrollbar{display:none}
+ #rubriques a,#themes button{flex:none;display:inline-flex;align-items:center;min-height:44px}
+ .c3 .nm{font-size:15px;line-height:1.25}.c3 .dt{font-size:12px}
+ .pied3 .av,.avert{font-size:12px}
+ .veille{display:block;margin:18px 0 0;padding:12px 16px;min-height:44px;background:none;border:1px solid currentColor;font:400 13px/1.2 'Arimo',sans-serif;text-transform:uppercase;letter-spacing:.02em;color:inherit;border-radius:0}
+ .veille.on{background:#c98693;border-color:#c98693;color:#fff}
+}
+@media(min-width:701px){.veille{display:none}}
 .revue{margin:40px 0 0;padding:16px 18px;background:#efe9dc;border-left:3px solid #b08a4a;font-size:13px;line-height:1.5;max-width:640px}
 .revue b{font:700 12px/1 'Arimo';text-transform:uppercase;letter-spacing:.03em}.revue ul{margin:8px 0 0 18px}.revue a{text-decoration:underline}
 .pastille{display:inline-block;margin-left:6px;padding:1px 6px;font-size:10px;text-transform:uppercase;border:1px solid currentColor;border-radius:9px}
@@ -128,4 +148,8 @@ if(q)q.addEventListener('input',()=>{const v=q.value.toLowerCase().normalize('NF
  document.querySelectorAll('.carte[data-t]').forEach(c=>{const ok=!v||c.dataset.t.includes(v);c.style.display=ok?'':'none';if(ok){n++;c.classList.add('vu')}});
  document.querySelectorAll('.rubrique').forEach(s=>{s.style.display=[...s.querySelectorAll('.carte')].some(c=>c.style.display!=='none')?'':'none'});
  document.getElementById('vide').style.display=n?'none':'block'});
-</script></body></html>
+</script><script>(function(){document.querySelectorAll('.corps li').forEach(function(l){l.addEventListener('click',function(){l.classList.toggle('fait')})});
+var bd=document.querySelector('.bande');if(!bd||!('wakeLock' in navigator))return;var b=document.createElement('button');b.type='button';b.className='veille';
+var T='Garder l\u2019\u00e9cran allum\u00e9';b.textContent=T;var wl=null;
+b.onclick=async function(){try{if(wl){await wl.release();return}wl=await navigator.wakeLock.request('screen');b.classList.add('on');b.textContent='\u00c9cran allum\u00e9 \u00b7 toucher pour arr\u00eater';
+wl.addEventListener('release',function(){wl=null;b.classList.remove('on');b.textContent=T})}catch(e){}};bd.insertAdjacentElement('afterend',b)})();</script></body></html>
