@@ -1,0 +1,139 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Choisir sa viande · Brouillons de cuisine</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&family=Cormorant+Garamond:wght@400;700&family=Instrument+Serif&display=swap" rel="stylesheet"><style>
+:root{--paper:#faf9f5;--ink:#171713;--rule:#555;--ground:#e8e6e1;--muted:#8d8b85;--col:1012px;--ease:cubic-bezier(.22,1,.36,1)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--paper);color:var(--ink);font:400 14px/20px 'Arimo',sans-serif;-webkit-font-smoothing:antialiased;scroll-behavior:smooth}
+a{color:inherit;text-decoration:none} img{display:block;max-width:100%}
+.c{width:100%;max-width:var(--col);margin:0 auto;padding:0 16px}
+@media(min-width:1060px){.c{padding:0}}
+.serif{font-family:'Instrument Serif',serif;font-weight:400}
+.cap{font-size:12px;line-height:1.2;text-transform:uppercase}
+.coeur{width:.78em;height:.78em;fill:currentColor;vertical-align:-.02em;margin-left:.04em}
+/* en-tête */
+.mast{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;padding-top:34px;padding-bottom:44px}
+.titre-site{display:flex;flex-direction:column;gap:8px}
+.sous{color:var(--ink)}
+.mark{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(32px,4.2vw,48px);line-height:.95;letter-spacing:0;white-space:nowrap}
+footer .mark{font-size:clamp(34px,5.4vw,60px)}
+.mark.petit{font-size:clamp(28px,3.2vw,36px)}
+.nav{display:flex;gap:25px;margin-top:12px;white-space:nowrap}
+.nav a,.lien{position:relative;padding:8px 0}
+.nav a::after,.lien::after{content:"";position:absolute;left:0;bottom:4px;width:100%;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:right;transition:transform .18s var(--ease)}
+.nav a:hover::after,.lien:hover::after{transform:scaleX(1);transform-origin:left}
+/* photos */
+.cadre{position:relative;overflow:hidden;border:1px solid var(--rule);border-radius:3px;background:var(--ground)}
+.cadre img{width:100%;height:100%;object-fit:cover;transition:transform .25s var(--ease)}
+/* une */
+.une .cadre{height:clamp(150px,24vw,250px)}
+.une .cadre img{object-position:50% 52%}
+.legende{display:flex;gap:24px;justify-content:space-between;padding-top:16px;min-height:80px}
+.legende .t{width:256px;flex-shrink:0;font-size:20px;line-height:1.2}
+.legende .m{font-size:12px;margin-top:5px}
+.legende .d{flex:1}
+/* grilles */
+.label{margin-top:44px;font-family:'Cormorant Garamond',serif;font-weight:400;font-size:24px;line-height:1.1}
+.grille{display:grid;gap:50px;margin-top:20px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.grille.deux{grid-template-columns:338px 338px}
+.carte .cadre{height:380px}
+.carte:hover .cadre img{transform:scale(1.03)}
+.carte h3{font-family:'Instrument Serif',serif;font-weight:400;font-size:20px;line-height:1.2;letter-spacing:-.035em;margin-top:10px;transition:letter-spacing .25s var(--ease)}
+.carte:hover h3{letter-spacing:-.015em}
+/* à propos */
+.apropos{margin-top:56px}
+.apropos p{font-size:14px;line-height:20px;max-width:520px}
+/* menu des rubriques : une ligne */
+.rubs{margin-top:44px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 22px;padding:12px 0}
+.rubs a{position:relative;padding:4px 0;white-space:nowrap;font-weight:700}
+.rubs a sup{font-size:9px;margin-left:3px;vertical-align:4px}
+.rubs a::after{content:"";position:absolute;left:0;bottom:1px;width:100%;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:right;transition:transform .18s var(--ease)}
+.rubs a:hover::after{transform:scaleX(1);transform-origin:left}
+/* recherche (à la place de la lettre d'information) */
+.cherche{margin-top:35px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:20px 0;display:flex;justify-content:space-between;align-items:center;gap:24px}
+.cherche input{width:320px;max-width:60%;font:12px/1.2 'Arimo',sans-serif;background:transparent;color:var(--ink);border:0;border-bottom:1px solid transparent;padding:8px 3px;outline:none}
+.cherche input:focus{border-bottom-color:var(--rule)}
+.cherche input::placeholder{color:var(--muted)}
+.vide{margin-top:24px;display:none}
+/* pied */
+footer{margin-top:90px;padding-bottom:22px}
+footer .rang{display:flex;justify-content:space-between;gap:30px;margin-top:20px;font-size:12px}
+footer .avert{margin-top:20px;font-size:11px;max-width:640px}
+/* page de recette */
+.fil{display:flex;justify-content:space-between;margin-top:8px}
+.rtitre{font-family:'Instrument Serif',serif;font-size:clamp(40px,6.4vw,68px);line-height:.98;letter-spacing:-.04em;margin:22px 0 26px;max-width:900px}
+.bande{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.bande div{padding:14px 12px;border-left:1px solid var(--rule);min-height:64px}
+.bande div:first-child{border-left:0;padding-left:0}
+.bande b{display:block;font-weight:400;font-size:12px;text-transform:uppercase;margin-bottom:6px}
+.bande span{font-family:'Instrument Serif',serif;font-size:20px;line-height:1.1}
+.rphoto{margin-top:34px}
+.rphoto .cadre{aspect-ratio:4/5;max-height:860px;margin:0 auto;max-width:688px}
+.corps{display:grid;grid-template-columns:256px 1fr;gap:64px;margin-top:44px}
+.corps ul{list-style:none}
+.corps li{padding:7px 0;border-bottom:1px solid #d8d6d0}
+.corps h3{font-weight:400;font-size:12px;text-transform:uppercase;margin:22px 0 4px}
+.corps h3:first-of-type{margin-top:12px}
+.etape{display:grid;grid-template-columns:48px 1fr;padding:14px 0;border-bottom:1px solid #d8d6d0}
+.etape:first-of-type{padding-top:4px}
+.etape i{font-style:normal;font-family:'Instrument Serif',serif;font-size:28px;line-height:1}
+.note{margin-top:26px;font-family:'Instrument Serif',serif;font-size:22px;line-height:1.15;letter-spacing:-.02em}
+.note b{display:block;font:400 12px/1.2 'Arimo',sans-serif;text-transform:uppercase;letter-spacing:0;margin-bottom:8px}
+.src{margin-top:36px;font-size:12px;color:var(--muted)}
+.suite{display:grid;grid-template-columns:1fr 1fr;margin-top:50px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.suite a{padding:20px 12px;min-height:110px;display:flex;flex-direction:column;justify-content:space-between}
+.suite a+a{border-left:1px solid var(--rule);text-align:right}
+.suite a:first-child{padding-left:0}
+.suite span.n{font-family:'Instrument Serif',serif;font-size:23px;line-height:1.1;letter-spacing:-.035em}
+/* mouvement discret */
+@media(prefers-reduced-motion:no-preference){
+ .js .mast .mark{opacity:0;transform:translateY(16px);transition:transform .9s var(--ease),opacity .5s}
+ .js.ok .mast .mark{opacity:1;transform:none}
+ .js .une .cadre,.js .rphoto .cadre{clip-path:inset(0 0 100% 0);transition:clip-path .9s var(--ease) .25s}
+ .js.ok .une .cadre,.js.ok .rphoto .cadre{clip-path:inset(0)}
+ .js .rev .cadre{clip-path:inset(100% 0 0 0);transition:clip-path .7s var(--ease)}
+ .js .rev.vu .cadre{clip-path:inset(0)}
+}
+/* petits écrans */
+@media(max-width:760px){
+ .mast{flex-direction:column;gap:14px;padding-bottom:28px}.nav{gap:18px;margin-top:0}
+ .legende{flex-direction:column;gap:6px}.legende .t{width:auto}
+ .grille,.grille.deux{grid-template-columns:1fr 1fr;gap:24px 16px}
+ .carte .cadre{height:auto;aspect-ratio:4/5}.carte h3{font-size:17px}
+ .bande{grid-template-columns:1fr 1fr}
+ .rubs{justify-content:flex-start;gap:4px 18px}
+ .bande div:nth-child(3){border-left:0;padding-left:0}.bande div:nth-child(-n+2){border-bottom:1px solid var(--rule)}
+ .corps{grid-template-columns:1fr;gap:28px}
+ .cherche{flex-direction:column;align-items:flex-start}.cherche input{width:100%;max-width:none}
+ footer .rang{flex-direction:column;gap:8px}
+}
+
+.rphoto .cadre{border:0;border-radius:0}
+.rtitre,.suite span.n,.bande span,.etape i,.note{font-family:'Cormorant Garamond',serif;font-weight:400;letter-spacing:0}
+.rtitre{font-size:clamp(40px,5.6vw,62px);line-height:1.05;margin:24px 0 30px;font-weight:700}
+.bande span{font-size:22px;line-height:1.1}
+.etape i{font-size:30px}
+.suite span.n{font-size:24px;line-height:1.15}
+.note{font-size:22px;line-height:1.25}
+.corps h2{margin-bottom:18px}
+.corps h3:first-of-type{margin-top:0}
+footer.c{margin-top:100px}
+
+.chap{font-size:19px;line-height:1.5;max-width:760px;margin:30px 0}
+.tab{width:100%;border-collapse:collapse;margin:20px 0 10px;font-size:15px}.tab th{font:700 12px/1 'Arimo';text-transform:uppercase;text-align:left;padding:10px 8px;border-bottom:1px solid var(--rule)}
+.tab td{padding:10px 8px;border-bottom:1px solid var(--ground);vertical-align:top}.tab a{text-decoration:underline}
+.tp{margin-top:80px;padding-top:30px;border-top:1px solid var(--rule)}.tp h2{font:400 40px/1.1 'Cormorant Garamond',serif;margin:0 0 8px}.us{margin:0 0 22px;opacity:.7}
+.deux{display:grid;grid-template-columns:minmax(220px,1fr) 2fr;gap:40px}@media(max-width:700px){.deux{grid-template-columns:1fr}}
+.tp ul{margin:8px 0 0;padding-left:0;list-style:none}.tp li{padding:8px 0;border-bottom:1px solid var(--ground)}
+.tp .etape{display:flex;gap:18px;margin:0 0 14px}.tp .etape i{font:400 28px/1 'Cormorant Garamond',serif;min-width:26px}.tp .etape p{margin:0;line-height:1.45}
+.var{margin-top:24px}.var summary{cursor:pointer}.util{margin-top:22px;font-size:14px;line-height:1.6}.util a{text-decoration:underline}
+.conf{margin:80px 0 0;padding:16px 18px;background:#efe9dc;border-left:3px solid #b08a4a;font-size:14px;line-height:1.5;max-width:700px}.conf b{font:700 12px/1 'Arimo';text-transform:uppercase}
+.fam{font:400 14px/1 'Arimo';text-transform:uppercase;letter-spacing:.06em;margin:70px 0 -50px;opacity:.6}.tp .note{margin:24px 0 0;padding:14px 16px;background:#efe9dc;font-size:15px;line-height:1.5;max-width:700px}.tp .note b{display:block;font:700 12px/1 'Arimo';text-transform:uppercase;margin-bottom:6px}.gtitre{font:400 26px/1.2 'Cormorant Garamond',serif;margin:34px 0 4px}.tab td:first-child{white-space:nowrap;width:30%}.etiq{margin-left:10px;font-size:11px;opacity:.55;vertical-align:middle}.geste{margin-top:50px}.liens li{display:inline-block;margin-right:18px;border:0}.srct{margin-top:60px;font-size:13px;opacity:.7;max-width:700px}
+</style></head><body><header class="c mast"><div class="titre-site"><a class="mark petit" href="../index.html">Brouillons de cuisine</a><span class="sous cap">Recettes mises de côté</span></div><nav class="nav cap"><a href="../index.html#recettes">Recettes</a><a href="../index.html#rubriques">Rubriques</a><a href="../index.html#apropos">À propos</a><a href="../index.html#chercher">Chercher</a></nav></header><main class="c"><div class="fil cap"><a class="lien" href="../index.html#techniques">Techniques</a></div><h1 class="rtitre">Choisir sa viande</h1><p class="chap">Le bon morceau tient en une question : la viande est-elle faite pour <b>cuire vite</b> ou pour <b>cuire longtemps</b> ? Les muscles peu sollicités par l'animal (le dos, la longe) sont tendres : on les cuit vite. Les muscles très sollicités (joue, collier, jarret, poitrine) sont riches en tissu conjonctif : une cuisson longue et douce le transforme en sauce onctueuse et rend la viande fondante.</p><aside class="conf"><b>Statut des informations [confiant]</b><p>Les noms de morceaux viennent des sources citées en bas de page. Le classement « cuisson rapide » ou « cuisson longue » est un repère général tiré de mes connaissances, sans garantie : il est recoupé, morceau par morceau, avec ce que fait chaque recette du carnet. En cas de doute, le boucher a le dernier mot.</p></aside><section class="tp" id="le-boeuf"><h2>Le bœuf</h2><h3 class="gtitre">À cuisson longue : braiser, mijoter, bouillir</h3><p class="us">Muscles très sollicités : riches en tissu conjonctif, ils deviennent fondants après une longue cuisson douce.</p><table class="tab"><thead><tr><th>Morceau</th><th>Dans le carnet</th></tr></thead><tbody><tr><td>Joue</td><td><a href="../recettes/carbonnade-flamande-joue-de-boeuf-biere-brune-pain-d-epices-.html">Carbonnade flamande (joue de bœuf, bière brune, pain d'épices) et frites maison</a> · <a href="../recettes/pot-au-feu-de-joue-de-boeuf.html">Pot-au-feu de joue de bœuf</a> · <a href="../recettes/boeuf-carottes-aux-epices-douces.html">Bœuf-carottes aux épices douces</a></td></tr><tr><td>Collier</td><td><span class="cap">pas encore dans le carnet</span></td></tr><tr><td>Paleron</td><td><a href="../recettes/terrine-de-queue-de-boeuf-en-pot-au-feu.html">Terrine de queue de bœuf en pot-au-feu</a> · <a href="../recettes/boeuf-bourguignon.html">Bœuf bourguignon</a> · <a href="../recettes/boeuf-bourguignon-maceration-au-cognac.html">Bœuf bourguignon (macération au cognac)</a></td></tr><tr><td>Macreuse</td><td><a href="../recettes/terrine-de-pot-au-feu-au-gingembre-et-a-la-citronnelle.html">Terrine de pot-au-feu au gingembre et à la citronnelle</a></td></tr><tr><td>Gîte</td><td><a href="../recettes/pot-au-feu.html">Pot-au-feu</a></td></tr><tr><td>Queue</td><td><a href="../recettes/daube-de-peter.html">Daube de Peter</a> · <a href="../recettes/terrine-de-queue-de-boeuf-en-pot-au-feu.html">Terrine de queue de bœuf en pot-au-feu</a></td></tr><tr><td>Poitrine</td><td><a href="../recettes/burgers-au-pulled-beef-et-avocat.html">Burgers au pulled beef et avocat</a></td></tr><tr><td>Plat de côtes</td><td><a href="../recettes/pot-au-feu.html">Pot-au-feu</a></td></tr><tr><td>Flanchet</td><td><span class="cap">pas encore dans le carnet</span></td></tr><tr><td>Veine grasse</td><td><span class="cap">pas encore dans le carnet</span></td></tr></tbody></table><h3 class="gtitre">À cuisson rapide : griller, poêler, rôtir</h3><p class="us">Muscles peu sollicités : tendres, ils se cuisent vite et saignants ou à point.</p><table class="tab"><thead><tr><th>Morceau</th><th>Dans le carnet</th></tr></thead><tbody><tr><td>Filet et aloyau</td><td><a href="../recettes/hachis-parmentier-maison.html">Hachis parmentier maison</a></td></tr><tr><td>Rumsteck</td><td><span class="cap">pas encore dans le carnet</span></td></tr><tr><td>Entrecôte (côtes)</td><td><a href="../recettes/sauce-chimichurri-et-entrecote-poelee.html">Sauce chimichurri et entrecôte poêlée</a> · <a href="../recettes/boeuf-croustillant-au-caramel-et-au-poivre.html">Bœuf croustillant au caramel et au poivre</a></td></tr><tr><td>Bavette</td><td><a href="../recettes/bavette-poelee-a-l-echalote-croustillante.html">Bavette poêlée à l'échalote croustillante</a></td></tr><tr><td>Tranche</td><td><span class="cap">pas encore dans le carnet</span></td></tr><tr><td>Culotte</td><td><span class="cap">pas encore dans le carnet</span></td></tr><tr><td>Gîte à la noix</td><td><span class="cap">pas encore dans le carnet</span></td></tr></tbody></table><h3 class="gtitre">Selon la pièce, demander conseil au boucher</h3><p class="us">Les côtes couvertes peuvent se braiser ou se griller selon l'épaisseur et la découpe.</p><table class="tab"><thead><tr><th>Morceau</th><th>Dans le carnet</th></tr></thead><tbody><tr><td>Côtes couvertes</td><td><span class="cap">pas encore dans le carnet</span></td></tr><tr><td>Crosse</td><td><span class="cap">pas encore dans le carnet</span></td></tr></tbody></table></section><section class="tp" id="le-veau"><h2>Le veau</h2><h3 class="gtitre">À cuisson longue : mijoter, braiser</h3><p class="us">Les morceaux de devant et de poitrine se prêtent aux blanquettes, sautés et ragoûts.</p><table class="tab"><thead><tr><th>Morceau</th><th>Dans le carnet</th></tr></thead><tbody><tr><td>Collier</td><td><a href="../recettes/hachis-parmentier-maison.html">Hachis parmentier maison</a></td></tr><tr><td>Épaule</td><td><a href="../recettes/saute-de-veau-aux-lardons-jus-naturel-sans-farine.html">Sauté de veau aux lardons, jus naturel sans farine</a> · <a href="../recettes/blanquette-de-veau-a-la-creme.html">Blanquette de veau à la crème</a></td></tr><tr><td>Tendron</td><td><a href="../recettes/blanquette-de-veau-a-la-creme.html">Blanquette de veau à la crème</a></td></tr><tr><td>Poitrine</td><td><span class="cap">pas encore dans le carnet</span></td></tr><tr><td>Flanchet</td><td><span class="cap">pas encore dans le carnet</span></td></tr><tr><td>Jarret</td><td><a href="../recettes/veau-printanier.html">Veau printanier</a></td></tr><tr><td>Crosse</td><td><span class="cap">pas encore dans le carnet</span></td></tr></tbody></table><h3 class="gtitre">À cuisson rapide : rôtir, poêler</h3><p class="us">Les morceaux du dos et de l'arrière sont tendres : rôtis, escalopes, côtes.</p><table class="tab"><thead><tr><th>Morceau</th><th>Dans le carnet</th></tr></thead><tbody><tr><td>Longe</td><td><span class="cap">pas encore dans le carnet</span></td></tr><tr><td>Côtes premières</td><td><span class="cap">pas encore dans le carnet</span></td></tr><tr><td>Côtes secondes</td><td><span class="cap">pas encore dans le carnet</span></td></tr><tr><td>Côtes découvertes</td><td><span class="cap">pas encore dans le carnet</span></td></tr><tr><td>Quasi</td><td><a href="../recettes/mijote-de-veau-aux-champignons-des-bois.html">Mijoté de veau aux champignons des bois</a></td></tr><tr><td>Noix, noix pâtissière, sous-noix</td><td><span class="cap">pas encore dans le carnet</span></td></tr></tbody></table></section><section class="tp" id="le-porc"><h2>Le porc</h2><h3 class="gtitre">À cuisson rapide : rôtir, poêler, griller</h3><p class="us">Le filet et le carré sont maigres et tendres : attention à ne pas les dessécher.</p><table class="tab"><thead><tr><th>Morceau</th><th>Dans le carnet</th></tr></thead><tbody><tr><td>Filet (milieu et pointe)</td><td><a href="../recettes/filet-mignon-de-base.html">Filet mignon (de base)</a> · <a href="../recettes/filet-mignon-de-porc-cuisson-basse-temperature-et-petit-jus.html">Filet mignon de porc, cuisson basse température et petit jus</a> · <a href="../recettes/filet-mignon-au-four-sauce-aux-lardons-fumes.html">Filet mignon au four, sauce aux lardons fumés</a> · <a href="../recettes/gratin-dauphinois-au-curry-et-filet-mignon-braise-condiment-.html">Gratin dauphinois au curry et filet mignon braisé, condiment yaourt et citron confit</a> <span class="cap">+4</span></td></tr><tr><td>Carré</td><td><span class="cap">pas encore dans le carnet</span></td></tr><tr><td>Jambon</td><td><a href="../recettes/sauce-forestiere.html">Sauce forestière</a> · <a href="../recettes/croque-monsieur-a-la-bechamel-au-gruyere.html">Croque-monsieur à la béchamel au gruyère</a> · <a href="../recettes/galettes-de-sarrasin-bretonnes-pate-et-complete.html">Galettes de sarrasin bretonnes (pâte et complète)</a> · <a href="../recettes/salade-parisienne-de-champignons-de-paris-et-jambon-de-paris.html">Salade parisienne de champignons de Paris et jambon de Paris</a> <span class="cap">+1</span></td></tr></tbody></table><h3 class="gtitre">Cuisson moyenne à longue : rôtir, braiser, sauter</h3><p class="us">Plus persillés, ils supportent une cuisson plus longue.</p><table class="tab"><thead><tr><th>Morceau</th><th>Dans le carnet</th></tr></thead><tbody><tr><td>Échine</td><td><a href="../recettes/roti-de-porc-dans-l-echine-persille.html">Rôti de porc dans l'échine, persillé</a> · <a href="../recettes/porc-au-caramel.html">Porc au caramel</a> · <a href="../recettes/porc-au-caramel-facon-traiteur.html">Porc au caramel façon traiteur</a> · <a href="../recettes/tagliatelles-a-la-bolognaise-ragu-mijote-et-pates-fraiches.html">Tagliatelles à la bolognaise, ragù mijoté et pâtes fraîches</a> <span class="cap">+3</span></td></tr><tr><td>Palette</td><td><span class="cap">pas encore dans le carnet</span></td></tr><tr><td>Épaule</td><td><span class="cap">pas encore dans le carnet</span></td></tr><tr><td>Sauté de porc</td><td><a href="../recettes/curry-vert-de-porc-aux-epinards.html">Curry vert de porc aux épinards</a> · <a href="../recettes/curry-vert-de-porc-aux-epinards-elements.html">Curry vert de porc aux épinards (éléments)</a></td></tr></tbody></table><h3 class="gtitre">À cuisson longue, salage ou terrines</h3><p class="us">Morceaux gélatineux et gras : mijotés, salés, fumés, ou en terrine.</p><table class="tab"><thead><tr><th>Morceau</th><th>Dans le carnet</th></tr></thead><tbody><tr><td>Jarret</td><td><a href="../recettes/terrine-de-jarret-de-porc.html">Terrine de jarret de porc</a></td></tr><tr><td>Poitrine</td><td><a href="../recettes/pates-carbonara-sans-creme.html">Pâtes carbonara (sans crème)</a> · <a href="../recettes/tagliatelles-a-la-bolognaise-ragu-mijote-et-pates-fraiches.html">Tagliatelles à la bolognaise, ragù mijoté et pâtes fraîches</a> · <a href="../recettes/quiche-lorraine.html">Quiche lorraine</a> · <a href="../recettes/riz-frit-japonais-yakimeshi-poitrine-de-porc-chips-d-ail.html">Riz frit japonais (yakimeshi), poitrine de porc, chips d'ail</a> <span class="cap">+3</span></td></tr><tr><td>Travers</td><td><span class="cap">pas encore dans le carnet</span></td></tr><tr><td>Plat de côtes</td><td><span class="cap">pas encore dans le carnet</span></td></tr></tbody></table></section><section class="tp" id="l-agneau-et-le-mouton"><h2>L'agneau et le mouton</h2><h3 class="gtitre">À cuisson rapide : rôtir, griller</h3><p class="us">Selon la planche du Larousse : côtes, carré, selle et gigot se rôtissent ou se grillent.</p><table class="tab"><thead><tr><th>Morceau</th><th>Dans le carnet</th></tr></thead><tbody><tr><td>Côte première (4) et carré de 3 côtes premières</td><td><span class="cap">pas encore dans le carnet</span></td></tr><tr><td>Côte-filet « simple » ou « double » (5), ou selle anglaise</td><td><span class="cap">pas encore dans le carnet</span></td></tr><tr><td>Selle (6)</td><td><span class="cap">pas encore dans le carnet</span></td></tr><tr><td>Gigot entier (6 et 7) ou raccourci (7)</td><td><span class="cap">pas encore dans le carnet</span></td></tr></tbody></table><h3 class="gtitre">À cuisson longue : confire, mijoter, braiser</h3><p class="us">Épaule, collier et poitrine, riches en collagène, sont idéaux en ragoût, en navarin ou confits.</p><table class="tab"><thead><tr><th>Morceau</th><th>Dans le carnet</th></tr></thead><tbody><tr><td>Épaule (9)</td><td><a href="../recettes/tajine-aux-keftas.html">Tajine aux keftas</a> · <a href="../recettes/epaule-d-agneau-confite-puree-maison-et-petit-jus.html">Épaule d'agneau confite, purée maison et petit jus</a> · <a href="../recettes/navarin-d-agneau-de-printemps.html">Navarin d'agneau de printemps</a> · <a href="../recettes/epaule-d-agneau-confite-au-four-bouillon-et-herbes.html">Épaule d'agneau confite au four, bouillon et herbes</a> <span class="cap">+1</span></td></tr><tr><td>Collier (1)</td><td><a href="../recettes/navarin-d-agneau-de-printemps.html">Navarin d'agneau de printemps</a></td></tr><tr><td>Souris (jarret)</td><td><a href="../recettes/souris-d-agneau-confites-aux-rattes-et-a-l-ail.html">Souris d'agneau confites aux rattes et à l'ail</a> · <a href="../recettes/souris-d-agneau-confites-facon-tajine-cuites-sous-vide-a-la-.html">Souris d'agneau confites façon tajine, cuites sous vide à la vapeur</a></td></tr><tr><td>Poitrine et haut de côtes (8)</td><td><span class="cap">pas encore dans le carnet</span></td></tr></tbody></table></section><p class="srct">Sources : Nomenclatures du bœuf, du veau, du porc et du mouton : Ferrandi Paris, « Terrines, pâtés en croûte, rillettes, charcuteries… », p. 22-23 ; découpe de l'agneau : Grand Larousse gastronomique (édition 2007). Les modes de cuisson sont mes repères généraux [confiant], recoupés avec les recettes du carnet.</p></main><footer class="c"><a class="mark" href="../index.html">Brouillons de cuisine</a><div class="rang"><span>223 recettes</span><span><a class="lien" href="../index.html#apropos">À propos</a></span><span>Projet personnel</span></div><p class="avert">Projet personnel, sans but commercial. Recettes rassemblées de sources diverses, avec leur origine indiquée sur chaque page. Les photos sont générées par IA et ne montrent pas les plats d'origine.</p></footer><script>
+document.documentElement.classList.add('js');
+setTimeout(()=>document.documentElement.classList.add('ok'),50);
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('vu');io.unobserve(x.target)}}),{rootMargin:'0px 0px -10% 0px'}):null;
+document.querySelectorAll('.rev').forEach(c=>io?io.observe(c):c.classList.add('vu'));
+const q=document.getElementById('q');
+if(q)q.addEventListener('input',()=>{const v=q.value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');let n=0;
+ document.querySelectorAll('.carte[data-t]').forEach(c=>{const ok=!v||c.dataset.t.includes(v);c.style.display=ok?'':'none';if(ok){n++;c.classList.add('vu')}});
+ document.querySelectorAll('.rubrique').forEach(s=>{s.style.display=[...s.querySelectorAll('.carte')].some(c=>c.style.display!=='none')?'':'none'});
+ document.getElementById('vide').style.display=n?'none':'block'});
+</script></body></html>
